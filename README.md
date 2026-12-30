@@ -59,7 +59,7 @@ LSBF Singapore
 ![profile Details](screenshots/profile.png)
 
 ### AI Workout Recommendation
-![AI Recommendation](screenshots/airecommendation.png)
+![AI Recommendation](screenshots/ai-recommendation.png)
 
 ### Menstrual Cycle Tracking
 ![Cycle Calendar](screenshots/cycle.png)
