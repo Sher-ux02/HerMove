@@ -44,3 +44,22 @@ Sherin Jacob
 BSc Computer Science  
 University of East London
 LSBF Singapore
+
+## Application Screenshots
+
+### Welcome and Login
+![Welcome Screen](screenshots/welcome.png)
+![Login Screen](screenshots/login.png)
+
+### Home Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Workout Features
+![Workout Catalogue](screenshots/workouts.png)
+![profile Details](screenshots/profile.png)
+
+### AI Workout Recommendation
+![AI Recommendation](screenshots/ai-recommendation.png)
+
+### Menstrual Cycle Tracking
+![Cycle Calendar](screenshots/cycle.png)
