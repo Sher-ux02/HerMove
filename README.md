@@ -56,10 +56,10 @@ LSBF Singapore
 
 ### Workout Features
 ![Workout Catalogue](screenshots/workouts.png)
-![Workout Details](screenshots/workout-details.png)
+![profile Details](screenshots/profile.png)
 
 ### AI Workout Recommendation
-![AI Recommendation](screenshots/ai-recommendation.png)
+![AI Recommendation](screenshots/airecommendation.png)
 
 ### Menstrual Cycle Tracking
-![Cycle Calendar](screenshots/cycle-calendar.png)
+![Cycle Calendar](screenshots/cycle.png)
